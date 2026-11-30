@@ -4,11 +4,20 @@
   "title": "Hypersender",
   "description": "Send WhatsApp and SMS from your own numbers and send OTP codes from AI assistants.",
   "websiteUrl": "https://hypersender.com/mcp",
+  "icons": [
+    {
+      "src": "https://hypersender.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/hypersender/hypersender-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
