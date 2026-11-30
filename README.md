@@ -8,6 +8,7 @@ Hypersender MCP is a hosted [Model Context Protocol](https://modelcontextprotoco
 - **Transport:** Streamable HTTP
 - **Authentication:** OAuth
 - **Website:** [hypersender.com](https://hypersender.com)
+- **MCP page:** [hypersender.com/mcp](https://hypersender.com/mcp)
 - **Documentation:** [docs.hypersender.com](https://docs.hypersender.com)
 
 ## What you can do
@@ -22,7 +23,7 @@ Features depend on your subscription, the connected instance, and the permission
 
 ## Before you start
 
-You need a [Hypersender account](https://app.hypersender.com), a valid subscription for your chosen service, and a connected WhatsApp or SMS instance. Add the MCP endpoint to an OAuth-capable assistant, sign in, and select the instances and permissions you want to share.
+You need a [Hypersender account](https://app.hypersender.com), a valid subscription for your chosen service (see [pricing](https://hypersender.com/en/whatsapp-api-pricing)), and a connected WhatsApp or SMS instance. Add the MCP endpoint to an OAuth-capable assistant, sign in, and select the instances and permissions you want to share.
 
 Your instance API credentials remain in Hypersender. The assistant receives its own OAuth access to the instances and permissions you approve.
 
