@@ -1,5 +1,9 @@
 # Hypersender MCP
 
+[![Hypersender MCP connector](https://glama.ai/mcp/connectors/com.hypersender/hypersender/badges/score.svg)](https://glama.ai/mcp/connectors/com.hypersender/hypersender)
+
+Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.hypersender) as `com.hypersender/hypersender`.
+
 Send WhatsApp and SMS messages from your AI assistant using your Hypersender account.
 
 Hypersender MCP is a hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. It connects an assistant to the WhatsApp and SMS instances you approve, with permissions you can manage from your Hypersender dashboard.
