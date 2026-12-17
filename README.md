@@ -1,5 +1,7 @@
 # Hypersender MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hypersender-hypersender-mcp-acaede7f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hypersender-hypersender-mcp-acaede7f)
+
 [![Hypersender MCP connector](https://glama.ai/mcp/connectors/com.hypersender/hypersender/badges/score.svg)](https://glama.ai/mcp/connectors/com.hypersender/hypersender)
 
 Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.hypersender) as `com.hypersender/hypersender`.
