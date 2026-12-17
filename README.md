@@ -11,9 +11,10 @@ Hypersender MCP is a hosted [Model Context Protocol](https://modelcontextprotoco
 - **MCP endpoint:** `https://app.hypersender.com/mcp`
 - **Transport:** Streamable HTTP
 - **Authentication:** OAuth
-- **Website:** [hypersender.com](https://hypersender.com)
-- **MCP page:** [hypersender.com/mcp](https://hypersender.com/mcp)
+- **Website:** [hypersender.com](https://hypersender.com/en)
+- **MCP page:** [hypersender.com/en/mcp](https://hypersender.com/en/mcp)
 - **Documentation:** [docs.hypersender.com](https://docs.hypersender.com)
+- **SDKs & Integrations:** [hypersender.com/en/sdks](https://hypersender.com/en/sdks) | [hypersender.com/en/integrations](https://hypersender.com/en/integrations)
 
 ## What you can do
 
